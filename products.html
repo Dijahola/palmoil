@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Golden Essence Oils | Products</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-yellow-50 text-gray-900">
+
+  <header class="bg-yellow-200 shadow-md">
+    <div class="container mx-auto flex justify-between items-center p-4">
+      <h1 class="text-2xl font-bold">Golden Essence Oils</h1>
+      <nav>
+        <ul class="hidden md:flex space-x-6">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="products.html" class="text-green-700 font-semibold">Products</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button id="menu-btn" class="md:hidden text-2xl">☰</button>
+      </nav>
+    </div>
+    <ul id="mobile-menu" class="hidden flex-col space-y-2 bg-yellow-100 p-4 md:hidden">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </header>
+
+  <section class="container mx-auto py-16 px-6">
+    <h2 class="text-3xl font-bold text-green-800 text-center">Our Products</h2>
+
+    <div class="grid md:grid-cols-3 gap-8 mt-10">
+      
+      <div class="bg-white shadow-lg p-6 rounded-lg text-center">
+        <img src="1litre.jpg" alt="1L Bottle" class="mx-auto mb-4">
+        <h3 class="text-xl font-bold">1L Bottle</h3>
+        <p class="mt-2 text-gray-600">Perfect for small family use.</p>
+        <p class="font-bold text-green-700 mt-2">₦2,520</p>
+        <button onclick="goToContact('1L Bottle')" class="mt-4 px-4 py-2 bg-green-600 text-white rounded-full hover:bg-green-700">
+          Order Now
+        </button>
+      </div>
+
+      <div class="bg-white shadow-lg p-6 rounded-lg text-center">
+        <img src="5litre.jpg" alt="5L Gallon" class="mx-auto mb-4">
+        <h3 class="text-xl font-bold">5L Gallon</h3>
+        <p class="mt-2 text-gray-600">Best for households and medium kitchens.</p>
+        <p class="font-bold text-green-700 mt-2">₦12,600</p>
+        <button onclick="goToContact('5L Gallon')" class="mt-4 px-4 py-2 bg-green-600 text-white rounded-full hover:bg-green-700">
+          Order Now
+        </button>
+      </div>
+
+      <div class="bg-white shadow-lg p-6 rounded-lg text-center">
+        <img src="25litre.jpg" alt="25L Keg" class="mx-auto mb-4">
+        <h3 class="text-xl font-bold">25L Keg</h3>
+        <p class="mt-2 text-gray-600">Perfect for bulk buyers, restaurants & resellers.</p>
+        <p class="font-bold text-green-700 mt-2">₦63,000</p>
+        <button onclick="goToContact('25L Keg')" class="mt-4 px-4 py-2 bg-green-600 text-white rounded-full hover:bg-green-700">
+          Order Now
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+
+<footer class="bg-yellow-200 text-white text-center py-6">
+  <p class="mt-2 italic text-black">&copy; 2025 Golden Essence Oils. All Rights Reserved.</p>
+  <p class="mt-2 italic text-green-500">
+    🌹 In Loving Memory of a Beautiful Soul – Forever in Our Hearts 🌹
+  </p>
+</footer>
+
+
+  <script>
+    
+    document.getElementById("menu-btn").addEventListener("click", () => {
+      document.getElementById("mobile-menu").classList.toggle("hidden");
+    });
+
+    
+    function goToContact(product) {
+      const encoded = encodeURIComponent(product);
+      window.location.href = `contact.html?product=${encoded}`;
+    }
+  </script>
+
+</body>
+</html>

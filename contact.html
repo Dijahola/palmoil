@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Golden Essence Oils | Contact</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-yellow-50 text-gray-900">
+
+  <header class="bg-yellow-200 shadow-md">
+    <div class="container mx-auto flex justify-between items-center p-4">
+      <h1 class="text-2xl font-bold">Golden Essence Oils</h1>
+      <nav>
+        <ul class="hidden md:flex space-x-6">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="contact.html" class="text-green-700 font-semibold">Contact</a></li>
+        </ul>
+        <button id="menu-btn" class="md:hidden text-2xl">☰</button>
+      </nav>
+    </div>
+    <ul id="mobile-menu" class="hidden flex-col space-y-2 bg-yellow-100 p-4 md:hidden">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </header>
+
+  
+  <section class="container mx-auto py-16 px-6">
+    <h2 class="text-3xl font-bold text-green-800 text-center">Get in Touch</h2>
+
+    <form class="mt-8 max-w-lg mx-auto bg-white p-6 rounded-lg shadow-md">
+      <input type="text" placeholder="Your Name" class="w-full p-3 border rounded mb-4">
+      <input type="email" placeholder="Your Email" class="w-full p-3 border rounded mb-4">
+
+      
+      <select class="w-full p-3 border rounded mb-4">
+        <option value="">-- Select a Product --</option>
+        <option value="1L Bottle">1L Bottle</option>
+        <option value="5L Gallon">5L Gallon</option>
+        <option value="25L Keg">25L Keg</option>
+      </select>
+
+      <textarea placeholder="Your Message" class="w-full p-3 border rounded mb-4"></textarea>
+      <button type="submit" class="w-full px-4 py-2 bg-green-600 text-white rounded-full hover:bg-green-700">
+        Send Message
+      </button>
+    </form>
+  </section>
+
+  <!-- 🌟 Footer -->
+ <footer class="bg-yellow-200 text-white text-center py-6">
+   <p class="mt-2 italic text-black">&copy; 2025 Golden Essence Oils. All Rights Reserved.</p>
+   <p class="mt-2 italic text-green-500">
+    🌹 In Loving Memory of a Beautiful Soul – Forever in Our Hearts 🌹
+   </p>
+  </footer>
+
+
+
+  <script>
+    
+    document.getElementById("menu-btn").addEventListener("click", () => {
+      document.getElementById("mobile-menu").classList.toggle("hidden");
+    });
+
+    
+    const urlParams = new URLSearchParams(window.location.search);
+    const selectedProduct = urlParams.get("product");
+    if (selectedProduct) {
+      const dropdown = document.querySelector("select");
+      dropdown.value = selectedProduct;
+    }
+
+    
+    const form = document.querySelector("form");
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+
+      const name = form.querySelector("input[type='text']").value.trim();
+      const email = form.querySelector("input[type='email']").value.trim();
+      const product = form.querySelector("select").value;
+      const message = form.querySelector("textarea").value.trim();
+
+      if (!name || !email || !product || !message) {
+        alert("⚠️ Please fill out all fields and select a product.");
+        return;
+      }
+
+      const phone = "2347038940757"; 
+      const whatsappMessage = `Hello Golden Essence Oils! 🌴\n\nMy name is ${name}.\nMy email is ${email}.\nI would like to order: ${product}.\n\nMessage: ${message}`;
+      const encodedMessage = encodeURIComponent(whatsappMessage);
+
+      window.open(`https://wa.me/${phone}?text=${encodedMessage}`, "_blank");
+      form.reset();
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Golden Essence Oils | About</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-yellow-50 text-gray-900">
+
+  <header class="bg-yellow-200 shadow-md">
+    <div class="container mx-auto flex justify-between items-center p-4">
+      <h1 class="text-2xl font-bold">Golden Essence Oils</h1>
+      <nav>
+        <ul class="hidden md:flex space-x-6">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" class="text-green-700 font-semibold">About</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button id="menu-btn" class="md:hidden text-2xl">☰</button>
+      </nav>
+    </div>
+    <ul id="mobile-menu" class="hidden flex-col space-y-2 bg-yellow-100 p-4 md:hidden">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </header>
+
+  <!-- 🌟 About Section -->
+  <section class="py-16 px-6 text-center">
+    <h1 class="text-4xl font-bold text-green-700">About Golden Essence Oils</h1>
+    <p class="mt-6 max-w-3xl mx-auto text-gray-700 leading-relaxed">
+      Golden Essence Oils was founded with a passion for purity, tradition, and wellness.  
+      We are committed to providing palm oil that is 100% natural, healthy, and sourced responsibly.  
+      Our oils bring authentic flavor to your meals while supporting sustainable farming practices.  
+    </p>
+
+    <div class="mt-8 max-w-3xl mx-auto text-gray-700 leading-relaxed space-y-6">
+      <p class="italic">
+        This website is a tribute to my late mother, whose kindness and compassion touched the lives of everyone who knew her.  
+        She lived with a heart full of generosity and a spirit that always reached out to help others.  
+      </p>
+      <p>
+        To honor her memory, <span class="font-semibold">all profits from your purchases will be donated to support orphanages</span>,  
+        carrying forward her mission of love, care, and selflessness.  
+      </p>
+      <p class="italic">
+        Every bottle of Golden Essence Oil is more than just a product — it is a symbol of her enduring legacy.  
+        With each purchase, you are not only nourishing your family with pure, organic oil, but also joining hands in spreading kindness to children in need.  
+      </p>
+      <p>
+        Her memory continues to inspire us every day, reminding us that true wealth lies not in what we keep, but in what we give.  
+        Through Golden Essence Oils, we hope to keep her light shining, one act of kindness at a time.  
+      </p>
+    </div>
+
+    
+    <p id="more-text" class="hidden mt-6 max-w-3xl mx-auto text-gray-700 leading-relaxed">
+      Golden Essence Oils is not just a brand, but a promise to continue the values of love, kindness, and giving.  
+      Each drop of oil carries the warmth of a legacy built on compassion and generosity.  
+      By supporting us, you are helping to spread that light and keep a beautiful soul’s memory alive.  
+    </p>
+
+    
+    <button id="read-more-btn" class="mt-6 px-6 py-2 bg-green-700 text-white rounded-full hover:bg-green-800">
+      Read More
+    </button>
+  </section>
+
+  
+  <footer class="bg-yellow-200 text-white text-center py-6">
+    <p class="mt-2 italic text-black">&copy; 2025 Golden Essence Oils. All Rights Reserved.</p>
+    <p class="mt-2 italic text-green-500">
+      🌹 In Loving Memory of a Beautiful Soul – Forever in Our Hearts 🌹
+    </p>
+  </footer>
+
+  <script>
+    document.getElementById("menu-btn").addEventListener("click", () => {
+      document.getElementById("mobile-menu").classList.toggle("hidden");
+    });
+
+    const moreText = document.getElementById("more-text");
+    const btn = document.getElementById("read-more-btn");
+
+    btn.addEventListener("click", () => {
+      moreText.classList.toggle("hidden");
+      btn.textContent = moreText.classList.contains("hidden") ? "Read More" : "Read Less";
+    });
+  </script>
+</body>
+</html>

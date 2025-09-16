@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Golden Essence Oils | Home</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+
+</head>
+<body class="bg-gray-50 font-sans">
+
+
+  <nav class="bg-green-700 text-white fixed top-0 left-0 w-full shadow-md z-50">
+    <div class="container mx-auto flex items-center justify-between px-4 py-3">
+      
+      <a href="index.html" class="text-2xl font-bold tracking-wide">Golden Essence Oils</a>
+
+      <ul class="hidden md:flex space-x-6 font-medium">
+        <li><a href="index.html" class="nav-link hover:text-yellow-300">Home</a></li>
+        <li><a href="about.html" class="nav-link hover:text-yellow-300">About</a></li>
+        <li><a href="products.html" class="nav-link hover:text-yellow-300">Products</a></li>
+        <li><a href="contact.html" class="nav-link hover:text-yellow-300">Contact</a></li>
+      </ul>
+
+      
+      <button id="menu-btn" class="md:hidden focus:outline-none text-2xl">
+        ☰
+      </button>
+    </div>
+
+  
+    <div id="mobile-menu" class="hidden md:hidden bg-green-600">
+      <ul class="flex flex-col space-y-2 p-4">
+        <li><a href="index.html" class="nav-link block hover:text-yellow-300">Home</a></li>
+        <li><a href="about.html" class="nav-link block hover:text-yellow-300">About</a></li>
+        <li><a href="products.html" class="nav-link block hover:text-yellow-300">Products</a></li>
+        <li><a href="contact.html" class="nav-link block hover:text-yellow-300">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="mt-20"></div>
+  <section class="bg-yellow-100 text-center py-16 px-6">
+    <h1 class="text-4xl md:text-5xl font-bold text-green-700">Welcome to Golden Essence Oils</h1>
+    <p class="mt-4 text-lg text-gray-700">Pure, organic palm oil crafted with care 🌴</p>
+    <a href="products.html" class="mt-6 inline-block px-6 py-3 bg-green-700 text-white rounded-full hover:bg-green-800">
+      Shop Now
+    </a>
+  </section>
+
+  <section class="py-16 px-6 text-center">
+    <h2 class="text-3xl font-bold text-green-700">Why Choose Us?</h2>
+    <p class="mt-4 max-w-2xl mx-auto text-gray-600">
+      At Golden Essence Oils, we deliver palm oil that’s 100% natural, healthy, and perfect for your kitchen needs. 
+      Our oils are sourced responsibly and processed with care to ensure top quality.
+    </p>
+    <a href="about.html" class="mt-6 inline-block px-6 py-2 bg-green-600 text-white rounded-full hover:bg-green-700">
+      Learn More
+    </a>
+  </section>
+
+  <footer class="bg-yellow-200 text-white text-center py-6">
+    <p class="mt-2 italic text-black">&copy; 2025 Golden Essence Oils. All Rights Reserved.</p>
+    <p class="mt-2 italic text-green-500">
+    🌹 In Loving Memory of a Beautiful Soul – Forever in Our Hearts 🌹
+  </p>
+  </footer>
+
+  <script>
+    document.getElementById("menu-btn").addEventListener("click", () => {
+      document.getElementById("mobile-menu").classList.toggle("hidden");
+    });
+
+    const currentPage = window.location.pathname.split("/").pop();
+    document.querySelectorAll(".nav-link").forEach(link => {
+      if (link.getAttribute("href") === currentPage) {
+        link.classList.add("text-yellow-300", "font-bold");
+      }
+    });
+  </script>
+</body>
+</html>
